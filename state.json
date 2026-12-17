@@ -1,6 +1,6 @@
 {
 "fails": {},
-"feed_fail_runs": 1,
+"feed_fail_runs": 0,
 "posted": {
 "ardexpert-28495": 1797388059,
 "ardexpert-28521": 1797388059,
@@ -41,6 +41,7 @@
 "ardexpert-29802": 1797388059,
 "ardexpert-29817": 1797388059,
 "ardexpert-29839": 1797388059,
+"ardexpert-29852": 1797472795,
 "ardexpert-29862": 1797388059,
 "ardexpert-29874": 1797388059,
 "ardexpert-29875": 1797388059,
@@ -57,7 +58,9 @@
 "ardexpert-29899": 1797388074,
 "ardexpert-29900": 1797428371,
 "ardexpert-29901": 1797428377,
-"ardexpert-29902": 1797428386
+"ardexpert-29902": 1797428386,
+"ardexpert-29903": 1797472789,
+"ardexpert-29904": 1797472800
 },
 "send_fail_runs": 0
 }
