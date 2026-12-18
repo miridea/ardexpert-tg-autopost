@@ -1,6 +1,6 @@
 {
 "fails": {},
-"feed_fail_runs": 1,
+"feed_fail_runs": 0,
 "posted": {
 "ardexpert-28495": 1797388059,
 "ardexpert-28521": 1797388059,
@@ -72,7 +72,10 @@
 "ardexpert-29920": 1797536571,
 "ardexpert-29921": 1797548707,
 "ardexpert-29922": 1797548713,
-"ardexpert-29923": 1797548720
+"ardexpert-29923": 1797548720,
+"ardexpert-29925": 1797582000,
+"ardexpert-29926": 1797582006,
+"ardexpert-29927": 1797582013
 },
 "send_fail_runs": 0
 }
